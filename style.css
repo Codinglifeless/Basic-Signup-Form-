@@ -140,6 +140,12 @@ input::placeholder {
     font-weight: 500;
 }
 
+.button button:hover {
+    border: 4px solid #1b7f7a;
+    background-color: #1a2b3c;
+    color: #d0e0dc;
+}
+
 .account {
     font-family: 'Lora', sans-serif;
     font-size: 14px;
